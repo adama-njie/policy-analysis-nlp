@@ -1,0 +1,101 @@
+entity	category	subcategory
+solar power	renewable	generation
+photovoltaic	renewable	generation
+solar PV	renewable	generation
+solar panels	renewable	technology
+concentrated solar power	renewable	generation
+CSP	renewable	generation
+wind energy	renewable	generation
+wind power	renewable	generation
+onshore wind	renewable	generation
+offshore wind	renewable	generation
+wind turbines	renewable	technology
+hydropower	renewable	generation
+hydroelectric power	renewable	generation
+tidal energy	renewable	generation
+wave energy	renewable	generation
+ocean energy	renewable	generation
+geothermal energy	renewable	generation
+geothermal power	renewable	generation
+biomass	renewable	generation
+bioenergy	renewable	generation
+biofuels	renewable	fuel
+biogas	renewable	fuel
+biodiesel	renewable	fuel
+bioethanol	renewable	fuel
+nuclear power	nuclear	generation
+nuclear energy	nuclear	generation
+nuclear fission	nuclear	technology
+nuclear fusion	nuclear	technology
+small modular reactors	nuclear	technology
+SMRs	nuclear	technology
+coal	fossil	fuel
+coal power	fossil	generation
+lignite	fossil	fuel
+natural gas	fossil	fuel
+gas power	fossil	generation
+oil	fossil	fuel
+petroleum	fossil	fuel
+crude oil	fossil	fuel
+diesel	fossil	fuel
+gasoline	fossil	fuel
+petrol	fossil	fuel
+LNG	fossil	fuel
+liquefied natural gas	fossil	fuel
+shale gas	fossil	fuel
+fracking	fossil	extraction
+hydrogen	alternative	fuel
+green hydrogen	alternative	fuel
+blue hydrogen	alternative	fuel
+grey hydrogen	alternative	fuel
+hydrogen fuel cells	alternative	technology
+fuel cells	alternative	technology
+battery storage	storage	technology
+energy storage	storage	technology
+lithium-ion batteries	storage	technology
+grid-scale storage	storage	infrastructure
+pumped hydro storage	storage	technology
+compressed air energy storage	storage	technology
+CAES	storage	technology
+thermal storage	storage	technology
+power grid	infrastructure	transmission
+electricity grid	infrastructure	transmission
+transmission network	infrastructure	transmission
+distribution network	infrastructure	distribution
+smart grid	infrastructure	technology
+microgrid	infrastructure	technology
+grid infrastructure	infrastructure	transmission
+interconnection	infrastructure	transmission
+electric vehicles	transport	technology
+EVs	transport	technology
+battery electric vehicles	transport	technology
+BEVs	transport	technology
+plug-in hybrid vehicles	transport	technology
+PHEVs	transport	technology
+charging infrastructure	transport	infrastructure
+fast charging	transport	technology
+vehicle-to-grid	transport	technology
+V2G	transport	technology
+heat pumps	efficiency	technology
+district heating	efficiency	infrastructure
+combined heat and power	efficiency	technology
+CHP	efficiency	technology
+cogeneration	efficiency	technology
+energy efficiency	efficiency	concept
+insulation	efficiency	technology
+building retrofits	efficiency	measure
+LED lighting	efficiency	technology
+smart meters	efficiency	technology
+demand response	efficiency	measure
+load management	efficiency	measure
+carbon capture and storage	mitigation	technology
+CCS	mitigation	technology
+carbon capture utilization and storage	mitigation	technology
+CCUS	mitigation	technology
+direct air capture	mitigation	technology
+renewable energy certificates	market	instrument
+RECs	market	instrument
+power purchase agreements	market	instrument
+PPAs	market	instrument
+capacity markets	market	mechanism
+ancillary services	market	service

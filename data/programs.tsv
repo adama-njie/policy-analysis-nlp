@@ -1,0 +1,80 @@
+entity	region	category
+European Green Deal	EU	climate_policy
+Green Deal	EU	climate_policy
+Fit for 55	EU	climate_policy
+REPowerEU	EU	energy_security
+Horizon Europe	EU	research
+Horizon 2020	EU	research
+Innovation Fund	EU	funding
+Modernisation Fund	EU	funding
+Just Transition Mechanism	EU	social_policy
+Just Transition Fund	EU	funding
+Connecting Europe Facility	EU	infrastructure
+CEF	EU	infrastructure
+European Climate Law	EU	legislation
+EU ETS	EU	market_mechanism
+Emissions Trading System	EU	market_mechanism
+European Emissions Trading System	EU	market_mechanism
+Renewable Energy Directive	EU	legislation
+RED	EU	legislation
+Energy Efficiency Directive	EU	legislation
+EED	EU	legislation
+Energy Performance of Buildings Directive	EU	legislation
+EPBD	EU	legislation
+Clean Energy for All Europeans	EU	policy_package
+Clean Energy Package	EU	policy_package
+National Energy and Climate Plans	EU	planning
+NECPs	EU	planning
+Paris Agreement	International	climate_treaty
+Kyoto Protocol	International	climate_treaty
+United Nations Framework Convention on Climate Change	International	climate_treaty
+UNFCCC	International	climate_treaty
+COP	International	climate_conference
+Sustainable Development Goals	International	development
+SDGs	International	development
+Inflation Reduction Act	US	climate_policy
+IRA	US	climate_policy
+Infrastructure Investment and Jobs Act	US	infrastructure
+Clean Power Plan	US	regulation
+Corporate Average Fuel Economy	US	regulation
+CAFE standards	US	regulation
+Energy Star	US	certification
+Green New Deal	US	policy_proposal
+Energiewende	Germany	energy_transition
+National Hydrogen Strategy	Germany	sectoral_strategy
+Climate Action Plan	Germany	climate_policy
+Klimaschutzplan	Germany	climate_policy
+Energy Transition	Germany	energy_policy
+Coal Phase-out	Germany	energy_policy
+National Climate Strategy	France	climate_policy
+Energy Transition for Green Growth Act	France	legislation
+Multiannual Energy Programme	France	planning
+Net Zero Strategy	UK	climate_policy
+Ten Point Plan for a Green Industrial Revolution	UK	policy_package
+Carbon Budget	UK	planning
+Climate Change Act	UK	legislation
+Contracts for Difference	UK	market_mechanism
+CfD	UK	market_mechanism
+Renewable Heat Incentive	UK	support_scheme
+RHI	UK	support_scheme
+Feed-in Tariff	UK	support_scheme
+FiT	UK	support_scheme
+National Determined Contributions	International	climate_commitment
+NDCs	International	climate_commitment
+Long-Term Strategies	International	climate_planning
+LTS	International	climate_planning
+Clean Development Mechanism	International	market_mechanism
+CDM	International	market_mechanism
+Global Methane Pledge	International	climate_initiative
+Mission Innovation	International	research_initiative
+Breakthrough Agenda	International	climate_initiative
+Race to Zero	International	climate_initiative
+Glasgow Climate Pact	International	climate_agreement
+Energy Efficiency First	EU	policy_principle
+Circular Economy Action Plan	EU	policy_framework
+Farm to Fork Strategy	EU	sectoral_strategy
+Biodiversity Strategy	EU	environmental_policy
+Taxonomy Regulation	EU	financial_regulation
+Sustainable Finance	EU	financial_policy
+Carbon Border Adjustment Mechanism	EU	trade_policy
+CBAM	EU	trade_policy

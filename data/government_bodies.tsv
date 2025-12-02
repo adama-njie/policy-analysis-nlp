@@ -1,0 +1,93 @@
+entity	region	category
+Department of Energy	US	ministry
+DOE	US	ministry
+Environmental Protection Agency	US	agency
+EPA	US	agency
+Federal Energy Regulatory Commission	US	regulator
+FERC	US	regulator
+Department of the Interior	US	ministry
+National Renewable Energy Laboratory	US	research
+NREL	US	research
+Energy Information Administration	US	agency
+EIA	US	agency
+Department of Transportation	US	ministry
+National Highway Traffic Safety Administration	US	agency
+NHTSA	US	agency
+Securities and Exchange Commission	US	regulator
+SEC	US	regulator
+Department for Energy Security and Net Zero	UK	ministry
+DESNZ	UK	ministry
+Department for Business Energy and Industrial Strategy	UK	ministry
+BEIS	UK	ministry
+Office of Gas and Electricity Markets	UK	regulator
+Ofgem	UK	regulator
+Committee on Climate Change	UK	advisory
+Climate Change Committee	UK	advisory
+CCC	UK	advisory
+Department for Environment Food and Rural Affairs	UK	ministry
+DEFRA	UK	ministry
+UK Energy Research Centre	UK	research
+UKERC	UK	research
+Federal Ministry for Economic Affairs and Climate Action	Germany	ministry
+BMWK	Germany	ministry
+Federal Ministry for the Environment	Germany	ministry
+Federal Environment Agency	Germany	agency
+Umweltbundesamt	Germany	agency
+UBA	Germany	agency
+Federal Network Agency	Germany	regulator
+Bundesnetzagentur	Germany	regulator
+German Energy Agency	Germany	agency
+dena	Germany	agency
+Fraunhofer Institute	Germany	research
+Ministry for the Ecological Transition	France	ministry
+Ministry of Energy Transition	France	ministry
+French Energy Regulatory Commission	France	regulator
+CRE	France	regulator
+Environment and Energy Management Agency	France	agency
+ADEME	France	agency
+Directorate General for Energy and Climate	France	agency
+DGEC	France	agency
+European Commission	EU	executive
+Commission	EU	executive
+Directorate-General for Energy	EU	directorate
+DG Energy	EU	directorate
+DG ENER	EU	directorate
+Directorate-General for Climate Action	EU	directorate
+DG Climate Action	EU	directorate
+DG CLIMA	EU	directorate
+European Environment Agency	EU	agency
+EEA	EU	agency
+Agency for the Cooperation of Energy Regulators	EU	regulator
+ACER	EU	regulator
+European Network of Transmission System Operators for Electricity	EU	network
+ENTSO-E	EU	network
+European Network of Transmission System Operators for Gas	EU	network
+ENTSO-G	EU	network
+Joint Research Centre	EU	research
+JRC	EU	research
+Innovation and Networks Executive Agency	EU	agency
+INEA	EU	agency
+European Investment Bank	EU	financial
+EIB	EU	financial
+European Bank for Reconstruction and Development	International	financial
+EBRD	International	financial
+International Renewable Energy Agency	International	agency
+IRENA	International	agency
+Intergovernmental Panel on Climate Change	International	scientific
+IPCC	International	scientific
+United Nations Environment Programme	International	agency
+UNEP	International	agency
+World Meteorological Organization	International	agency
+WMO	International	agency
+Ministry of Economy Trade and Industry	Japan	ministry
+METI	Japan	ministry
+Ministry of the Environment	Japan	ministry
+National Development and Reform Commission	China	planning
+NDRC	China	planning
+Ministry of Ecology and Environment	China	ministry
+National Energy Administration	China	agency
+NEA	China	agency
+Australian Renewable Energy Agency	Australia	agency
+ARENA	Australia	agency
+Clean Energy Regulator	Australia	regulator
+Department of Climate Change Energy the Environment and Water	Australia	ministry

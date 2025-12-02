@@ -1,0 +1,95 @@
+entity	region	policy_type
+carbon tax	General	fiscal
+emissions trading	General	market_based
+cap-and-trade	General	market_based
+carbon pricing	General	market_based
+renewable energy targets	General	target
+net zero target	General	target
+climate neutrality	General	target
+emission reduction targets	General	target
+decarbonization targets	General	target
+renewable portfolio standards	General	regulatory
+RPS	General	regulatory
+feed-in tariffs	General	support_scheme
+FIT	General	support_scheme
+renewable energy subsidies	General	support_scheme
+tax credits	General	fiscal
+production tax credits	General	fiscal
+investment tax credits	General	fiscal
+carbon offsets	General	market_based
+energy efficiency standards	General	regulatory
+building codes	General	regulatory
+appliance standards	General	regulatory
+vehicle emission standards	General	regulatory
+fuel economy standards	General	regulatory
+zero emission vehicle mandate	General	regulatory
+ZEV mandate	General	regulatory
+coal phase-out policy	General	phase_out
+fossil fuel subsidy reform	General	fiscal
+green public procurement	General	procurement
+sustainable finance regulations	General	financial
+climate risk disclosure	General	regulatory
+mandatory reporting	General	regulatory
+environmental impact assessment	General	regulatory
+EIA	General	regulatory
+strategic environmental assessment	General	planning
+renewable energy zones	General	planning
+spatial planning	General	planning
+grid connection priority	General	regulatory
+priority dispatch	General	regulatory
+net metering	General	regulatory
+demand-side management	General	regulatory
+energy performance certificates	General	regulatory
+EPC	General	regulatory
+minimum energy performance standards	General	regulatory
+MEPS	General	regulatory
+ban on internal combustion engines	General	phase_out
+ICE ban	General	phase_out
+plastic bag ban	General	regulatory
+single-use plastics ban	General	regulatory
+deforestation-free supply chains	General	regulatory
+methane reduction targets	General	target
+air quality standards	General	regulatory
+water quality standards	General	regulatory
+nature restoration	General	environmental
+protected areas	General	environmental
+biodiversity net gain	General	environmental
+circular economy policies	General	economic
+extended producer responsibility	General	regulatory
+EPR	General	regulatory
+right to repair	General	regulatory
+green bonds	General	financial
+climate finance	General	financial
+climate adaptation plans	General	planning
+resilience strategies	General	planning
+disaster risk reduction	General	planning
+coastal protection	General	environmental
+afforestation programs	General	environmental
+reforestation policies	General	environmental
+sustainable agriculture	General	sectoral
+organic farming support	General	sectoral
+precision agriculture	General	sectoral
+industrial decarbonization	General	sectoral
+green steel standards	General	sectoral
+sustainable aviation fuel mandate	General	sectoral
+SAF mandate	General	sectoral
+shipping emissions regulation	General	sectoral
+just transition policies	General	social
+green skills training	General	social
+climate education	General	social
+energy poverty alleviation	General	social
+consumer protection	General	regulatory
+transparency requirements	General	regulatory
+labeling schemes	General	regulatory
+eco-labels	General	regulatory
+environmental standards	General	regulatory
+pollution prevention	General	regulatory
+waste management regulations	General	regulatory
+recycling targets	General	target
+landfill bans	General	regulatory
+incineration regulations	General	regulatory
+hazardous waste controls	General	regulatory
+soil protection	General	environmental
+sustainable land use	General	planning
+green infrastructure	General	planning
+urban greening	General	planning

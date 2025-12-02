@@ -1,0 +1,59 @@
+entity	unit	category
+GDP	currency	economic
+gross domestic product	currency	economic
+GDP growth	percentage	economic
+economic growth	percentage	economic
+inflation rate	percentage	economic
+unemployment rate	percentage	economic
+employment rate	percentage	economic
+productivity	index	economic
+industrial production	index	economic
+trade balance	currency	economic
+budget deficit	currency	economic
+public debt	currency	economic
+debt-to-GDP ratio	percentage	economic
+CO2 emissions	tonnes	environmental
+carbon emissions	tonnes	environmental
+greenhouse gas emissions	tonnes_CO2eq	environmental
+methane emissions	tonnes	environmental
+air quality index	index	environmental
+particulate matter	micrograms	environmental
+PM2.5	micrograms	environmental
+PM10	micrograms	environmental
+nitrogen oxide emissions	tonnes	environmental
+sulfur dioxide emissions	tonnes	environmental
+water quality	index	environmental
+biodiversity index	index	environmental
+deforestation rate	hectares	environmental
+energy consumption	TWh	energy
+electricity consumption	TWh	energy
+primary energy consumption	Mtoe	energy
+final energy consumption	Mtoe	energy
+energy intensity	toe_per_GDP	energy
+renewable energy share	percentage	energy
+fossil fuel dependency	percentage	energy
+energy efficiency	index	energy
+capacity factor	percentage	energy
+load factor	percentage	energy
+energy poverty rate	percentage	social
+fuel poverty	percentage	social
+energy prices	currency_per_unit	economic
+electricity prices	currency_per_kWh	economic
+gas prices	currency_per_unit	economic
+oil prices	currency_per_barrel	economic
+carbon price	currency_per_tonne	economic
+renewable energy capacity	GW	energy
+installed capacity	GW	energy
+generation capacity	GW	energy
+energy security index	index	energy
+import dependency	percentage	energy
+temperature anomaly	degrees_celsius	environmental
+sea level rise	millimeters	environmental
+extreme weather events	count	environmental
+climate risk index	index	environmental
+carbon intensity	gCO2_per_kWh	environmental
+emissions intensity	tonnes_per_GDP	environmental
+renewable energy investment	currency	economic
+R&D spending	currency	economic
+green jobs	count	social
+energy sector employment	count	social

@@ -1,0 +1,5 @@
+spacy
+pandas
+transformers
+PyPDF2
+pyyaml

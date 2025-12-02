@@ -1,0 +1,60 @@
+entity	category
+European Commission	international_body
+United Nations	international_body
+World Bank	international_body
+International Monetary Fund	international_body
+International Energy Agency	international_body
+OECD	international_body
+NATO	international_body
+European Parliament	legislative_body
+Congress	legislative_body
+Senate	legislative_body
+House of Representatives	legislative_body
+Parliament	legislative_body
+Bundestag	legislative_body
+National Assembly	legislative_body
+utility companies	industry
+energy providers	industry
+oil and gas sector	industry
+renewable energy industry	industry
+automotive industry	industry
+manufacturing sector	industry
+financial institutions	industry
+insurance companies	industry
+technology sector	industry
+construction industry	industry
+agriculture sector	industry
+environmental groups	civil_society
+climate activists	civil_society
+consumer advocacy groups	civil_society
+labor unions	civil_society
+trade unions	civil_society
+NGOs	civil_society
+civil society organizations	civil_society
+community organizations	civil_society
+think tanks	civil_society
+research institutions	civil_society
+taxpayers	public
+citizens	public
+consumers	public
+households	public
+businesses	public
+small and medium enterprises	public
+SMEs	public
+local communities	public
+indigenous communities	public
+vulnerable populations	public
+low-income households	public
+industry stakeholders	industry
+private sector	industry
+public sector	government
+local governments	government
+municipalities	government
+regional authorities	government
+state governments	government
+federal agencies	government
+regulatory bodies	government
+international partners	international_body
+Member States	government
+developing countries	international_body
+developed nations	international_body
