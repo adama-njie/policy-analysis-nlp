@@ -34,7 +34,7 @@ transformer-based models to make these tasks easier and more efficient.
 Detects entities across six categories using TSV-based lists:
 
 -   POLICY
--   GOVERNMENT_BODY
+-   GOVERNMENT BODIES
 -   STAKEHOLDER
 -   INDICATOR
 -   PROGRAM
